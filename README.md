@@ -47,7 +47,7 @@ Imperfect perfection creates warmth. Software doesn't have to feel sterile or ov
 Whether you want to talk web architecture, swap Linux setup tips, collaborate on a project, or just geek out over code, drop me a message anywhere below and we can reply at our own pace:
  * Email: chips56471@gmail.com
  * Discord: chips56471
- * X : @chips56471
+ * Reddit : u/chips56471
       ( (
        ) )
     ........
